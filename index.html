@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Enfield Continental GT 650 — Born to Race</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Playfair+Display:ital,wght@1,400;1,700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a class="nav-logo" href="#">RE · GT650</a>
+    <ul class="nav-links">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#specs">Specs</a></li>
+      <li><a href="#engine">Engine</a></li>
+      <li><a href="#heritage">Heritage</a></li>
+      <li><a href="#pricing">Get Yours</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="grid-overlay"></div>
+    <div class="noise"></div>
+
+    <!-- SVG Motorcycle Illustration -->
+    <div class="bike-container">
+      <svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg"
+           style="width:100%; filter: drop-shadow(0 20px 80px rgba(200,55,26,0.3));">
+        <defs>
+          <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%"   stop-color="#c8371a" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#c8371a" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="tankGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%"   stop-color="#2a2218"/>
+            <stop offset="50%"  stop-color="#1a1510"/>
+            <stop offset="100%" stop-color="#0d0b08"/>
+          </linearGradient>
+          <linearGradient id="chromGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%"   stop-color="#d8d2c8"/>
+            <stop offset="50%"  stop-color="#a09890"/>
+            <stop offset="100%" stop-color="#786e64"/>
+          </linearGradient>
+          <linearGradient id="engineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%"   stop-color="#3a3228"/>
+            <stop offset="100%" stop-color="#1a1510"/>
+          </linearGradient>
+          <filter id="glow">
+            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+            <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+
+        <!-- Glow + Shadow -->
+        <ellipse cx="450" cy="460" rx="300" ry="40" fill="url(#glowGrad)"/>
+        <ellipse cx="450" cy="472" rx="280" ry="12" fill="rgba(0,0,0,0.5)"/>
+
+        <!-- REAR WHEEL -->
+        <circle cx="680" cy="400" r="90" fill="none" stroke="#2a2218" stroke-width="22"/>
+        <circle cx="680" cy="400" r="90" fill="none" stroke="url(#chromGrad)" stroke-width="2"/>
+        <g stroke="#c9a84c" stroke-width="1.5" opacity="0.7">
+          <line x1="680" y1="310" x2="680" y2="490"/>
+          <line x1="590" y1="400" x2="770" y2="400"/>
+          <line x1="616" y1="336" x2="744" y2="464"/>
+          <line x1="744" y1="336" x2="616" y2="464"/>
+          <line x1="607" y1="363" x2="753" y2="437"/>
+          <line x1="753" y1="363" x2="607" y2="437"/>
+        </g>
+        <circle cx="680" cy="400" r="18" fill="url(#chromGrad)" stroke="#c9a84c" stroke-width="1.5"/>
+        <circle cx="680" cy="400" r="6"  fill="#c8371a"/>
+
+        <!-- FRONT WHEEL -->
+        <circle cx="200" cy="400" r="90" fill="none" stroke="#2a2218" stroke-width="22"/>
+        <circle cx="200" cy="400" r="90" fill="none" stroke="url(#chromGrad)" stroke-width="2"/>
+        <g stroke="#c9a84c" stroke-width="1.5" opacity="0.7">
+          <line x1="200" y1="310" x2="200" y2="490"/>
+          <line x1="110" y1="400" x2="290" y2="400"/>
+          <line x1="136" y1="336" x2="264" y2="464"/>
+          <line x1="264" y1="336" x2="136" y2="464"/>
+          <line x1="127" y1="363" x2="273" y2="437"/>
+          <line x1="273" y1="363" x2="127" y2="437"/>
+        </g>
+        <circle cx="200" cy="400" r="18" fill="url(#chromGrad)" stroke="#c9a84c" stroke-width="1.5"/>
+        <circle cx="200" cy="400" r="6"  fill="#c8371a"/>
+
+        <!-- SWING ARM -->
+        <path d="M 580 370 Q 640 380 680 400" fill="none" stroke="#2a2218" stroke-width="18" stroke-linecap="round"/>
+        <path d="M 580 370 Q 640 380 680 400" fill="none" stroke="#484038" stroke-width="14" stroke-linecap="round"/>
+
+        <!-- MAIN FRAME TUBES -->
+        <path d="M 300 200 L 500 185" fill="none" stroke="#3a3228" stroke-width="12"/>
+        <path d="M 300 200 L 500 185" fill="none" stroke="#4a4238" stroke-width="8"/>
+        <path d="M 300 200 L 320 340 L 450 360" fill="none" stroke="#3a3228" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 300 200 L 320 340 L 450 360" fill="none" stroke="#4a4238" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 500 185 L 600 260 L 580 360" fill="none" stroke="#3a3228" stroke-width="10"/>
+
+        <!-- SEAT UNIT -->
+        <path d="M 490 170 Q 540 155 580 165 Q 610 175 620 195 Q 600 200 560 210 Q 530 215 490 210 Z" fill="#1a1510"/>
+        <path d="M 490 170 Q 540 155 580 165 Q 610 175 620 195 L 615 192 Q 595 183 560 175 Q 525 170 490 170 Z" fill="rgba(255,255,255,0.06)"/>
+        <path d="M 380 200 Q 430 185 500 182 Q 540 180 560 185 L 555 205 Q 530 200 490 202 Q 430 204 380 218 Z" fill="#2a1a10"/>
+
+        <!-- FUEL TANK -->
+        <path d="M 300 195 Q 340 170 420 165 Q 490 162 510 175 Q 510 210 490 225 Q 420 235 340 230 Q 295 225 290 210 Z" fill="url(#tankGrad)"/>
+        <path d="M 320 178 Q 380 168 450 168 Q 490 168 500 178 Q 460 172 380 174 Q 340 175 320 180 Z" fill="rgba(255,255,255,0.08)"/>
+        <rect x="370" y="185" width="80" height="24" rx="3" fill="#c8371a"/>
+        <text x="410" y="201" font-family="serif" font-size="10" fill="white" text-anchor="middle" font-weight="bold">ROYAL ENFIELD</text>
+        <path d="M 290 215 Q 310 230 340 232" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1"/>
+        <path d="M 510 178 Q 508 215 490 228" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1"/>
+
+        <!-- ENGINE BLOCK -->
+        <rect x="340" y="280" width="55" height="80" rx="5" fill="url(#engineGrad)"/>
+        <rect x="340" y="280" width="55" height="80" rx="5" fill="none" stroke="#5a5248" stroke-width="1"/>
+        <g stroke="#4a4238" stroke-width="1" opacity="0.8">
+          <line x1="340" y1="295" x2="395" y2="295"/>
+          <line x1="340" y1="305" x2="395" y2="305"/>
+          <line x1="340" y1="315" x2="395" y2="315"/>
+          <line x1="340" y1="325" x2="395" y2="325"/>
+          <line x1="340" y1="335" x2="395" y2="335"/>
+          <line x1="340" y1="345" x2="395" y2="345"/>
+        </g>
+        <rect x="410" y="275" width="55" height="85" rx="5" fill="url(#engineGrad)"/>
+        <rect x="410" y="275" width="55" height="85" rx="5" fill="none" stroke="#5a5248" stroke-width="1"/>
+        <g stroke="#4a4238" stroke-width="1" opacity="0.8">
+          <line x1="410" y1="290" x2="465" y2="290"/>
+          <line x1="410" y1="300" x2="465" y2="300"/>
+          <line x1="410" y1="310" x2="465" y2="310"/>
+          <line x1="410" y1="320" x2="465" y2="320"/>
+          <line x1="410" y1="330" x2="465" y2="330"/>
+          <line x1="410" y1="340" x2="465" y2="340"/>
+          <line x1="410" y1="350" x2="465" y2="350"/>
+        </g>
+        <path d="M 315 360 Q 320 340 340 330 L 465 330 Q 490 340 495 360 Q 490 385 460 390 L 320 390 Q 310 385 315 360 Z" fill="url(#engineGrad)"/>
+        <path d="M 315 360 Q 320 340 340 330 L 465 330 Q 490 340 495 360 Q 490 385 460 390 L 320 390 Q 310 385 315 360 Z" fill="none" stroke="#5a5248" stroke-width="1"/>
+        <path d="M 345 274 Q 360 265 405 265 Q 445 265 460 275 L 460 283 L 345 283 Z" fill="url(#chromGrad)" opacity="0.6"/>
+
+        <!-- EXHAUST -->
+        <path d="M 380 340 Q 350 370 320 390 Q 280 410 240 415 Q 680 415 700 415 Q 730 415 740 400" fill="none" stroke="#3a3228" stroke-width="14" stroke-linecap="round"/>
+        <path d="M 380 340 Q 350 370 320 390 Q 280 410 240 415 Q 680 415 700 415 Q 730 415 740 400" fill="none" stroke="url(#chromGrad)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M 430 340 Q 440 360 440 380 Q 440 410 460 415" fill="none" stroke="#3a3228" stroke-width="12"/>
+        <path d="M 430 340 Q 440 360 440 380 Q 440 410 460 415" fill="none" stroke="url(#chromGrad)" stroke-width="8"/>
+        <path d="M 380 340 Q 365 356 352 368" fill="none" stroke="rgba(60,40,20,0.8)" stroke-width="14"/>
+        <path d="M 430 340 Q 435 350 437 362" fill="none" stroke="rgba(60,40,20,0.8)" stroke-width="12"/>
+        <rect x="700" y="398" width="80" height="16" rx="8" fill="url(#chromGrad)"/>
+
+        <!-- FRONT FORKS -->
+        <path d="M 280 200 L 240 340 L 200 400" fill="none" stroke="#3a3228" stroke-width="16" stroke-linecap="round"/>
+        <path d="M 280 200 L 240 340 L 200 400" fill="none" stroke="url(#chromGrad)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 305 195 L 265 340 L 200 400" fill="none" stroke="#3a3228" stroke-width="16" stroke-linecap="round"/>
+        <path d="M 305 195 L 265 340 L 200 400" fill="none" stroke="url(#chromGrad)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 237 310 L 200 360" fill="none" stroke="#1a1510" stroke-width="20" stroke-linecap="round"/>
+        <path d="M 237 310 L 200 360" fill="none" stroke="#3a3228" stroke-width="14" stroke-linecap="round"/>
+        <path d="M 262 310 L 225 360" fill="none" stroke="#1a1510" stroke-width="20" stroke-linecap="round"/>
+        <path d="M 262 310 L 225 360" fill="none" stroke="#3a3228" stroke-width="14" stroke-linecap="round"/>
+
+        <!-- HEADLIGHT -->
+        <circle cx="175" cy="230" r="42" fill="#1a1510" stroke="url(#chromGrad)" stroke-width="5"/>
+        <circle cx="175" cy="230" r="34" fill="rgba(20,30,50,0.9)"/>
+        <circle cx="175" cy="230" r="30" fill="rgba(200,220,255,0.06)"/>
+        <circle cx="175" cy="230" r="36" fill="none" stroke="rgba(200,200,255,0.3)" stroke-width="2" filter="url(#glow)"/>
+        <line x1="175" y1="188" x2="200" y2="205" stroke="url(#chromGrad)" stroke-width="4"/>
+        <line x1="175" y1="272" x2="200" y2="255" stroke="url(#chromGrad)" stroke-width="4"/>
+
+        <!-- HANDLEBARS -->
+        <path d="M 300 190 Q 285 175 265 170 Q 250 168 245 172" fill="none" stroke="url(#chromGrad)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 305 192 Q 295 205 285 210 Q 270 215 262 210" fill="none" stroke="url(#chromGrad)" stroke-width="7" stroke-linecap="round"/>
+        <rect x="238" y="167" width="20" height="8" rx="4" fill="#1a1510" stroke="#5a5248" stroke-width="1"/>
+        <rect x="254" y="207" width="18" height="8" rx="4" fill="#1a1510" stroke="#5a5248" stroke-width="1"/>
+
+        <!-- REAR SUSPENSION -->
+        <path d="M 560 300 L 620 370" fill="none" stroke="#3a3228" stroke-width="10" stroke-linecap="round"/>
+        <path d="M 560 300 L 620 370" fill="none" stroke="url(#chromGrad)" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="560" cy="300" r="8" fill="url(#chromGrad)"/>
+        <circle cx="620" cy="370" r="8" fill="url(#chromGrad)"/>
+
+        <!-- BRAKE DISCS -->
+        <circle cx="200" cy="400" r="50" fill="none" stroke="rgba(180,160,120,0.3)" stroke-width="6"/>
+        <circle cx="680" cy="400" r="50" fill="none" stroke="rgba(180,160,120,0.3)" stroke-width="6"/>
+
+        <!-- TAIL LIGHT -->
+        <rect x="610" y="205" width="30" height="5" rx="2" fill="#c8371a" opacity="0.9" filter="url(#glow)"/>
+
+        <!-- INSTRUMENT CLUSTER -->
+        <circle cx="295" cy="178" r="18" fill="#0d0b08" stroke="url(#chromGrad)" stroke-width="3"/>
+        <circle cx="295" cy="178" r="13" fill="none" stroke="rgba(200,55,26,0.5)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- Hero Text -->
+    <div class="hero-content">
+      <div class="hero-eyebrow">Royal Enfield · 2024</div>
+      <h1 class="hero-title">
+        CONTINENTAL<br>
+        <span class="accent">GT</span> <span class="gold-text">650</span>
+      </h1>
+      <p class="hero-sub">Born from café racer culture. Forged in the spirit of 1960s Britain. The purist's machine.</p>
+      <div class="hero-cta-row">
+        <a href="#specs" class="btn-primary">Explore the Machine</a>
+        <a href="#pricing" class="btn-ghost">Get Yours</a>
+      </div>
+    </div>
+
+    <!-- Hero Stats -->
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">47</div>
+        <div class="stat-label">Horsepower</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">52</div>
+        <div class="stat-label">Nm Torque</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">648</div>
+        <div class="stat-label">cc Engine</div>
+      </div>
+    </div>
+
+    <!-- Scroll Hint -->
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <div class="scroll-text">Scroll</div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-inner">
+      <span>CONTINENTAL GT 650</span><span class="dot">◆</span>
+      <span>648CC PARALLEL TWIN</span><span class="dot">◆</span>
+      <span>CAFÉ RACER</span><span class="dot">◆</span>
+      <span>47 HORSEPOWER</span><span class="dot">◆</span>
+      <span>AIR-OIL COOLED</span><span class="dot">◆</span>
+      <span>HARRIS PERFORMANCE</span><span class="dot">◆</span>
+      <span>BORN TO RACE</span><span class="dot">◆</span>
+      <span>CONTINENTAL GT 650</span><span class="dot">◆</span>
+      <span>648CC PARALLEL TWIN</span><span class="dot">◆</span>
+      <span>CAFÉ RACER</span><span class="dot">◆</span>
+      <span>47 HORSEPOWER</span><span class="dot">◆</span>
+      <span>AIR-OIL COOLED</span><span class="dot">◆</span>
+      <span>HARRIS PERFORMANCE</span><span class="dot">◆</span>
+      <span>BORN TO RACE</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div>
+      <div class="section-tag reveal">The Legend</div>
+      <h2 class="story-heading reveal reveal-delay-1">
+        THE SPIRIT<br>OF THE<br>
+        <em>Open Road</em>
+      </h2>
+    </div>
+    <div class="story-text reveal reveal-delay-2">
+      <p>In the 1960s, a culture was born. Young rebels in Britain would strip their bikes down to the bare minimum, hunker over the tank, and race between café stops. They called themselves café racers. The Royal Enfield Continental GT 650 is their spiritual heir.</p>
+      <div class="story-divider"></div>
+      <p>With its <strong>sculpted tank</strong>, swept-back exhausts, clip-on handlebars, and a tucked-in riding position, every detail of the GT 650 is a love letter to that golden era of motorcycling — refined with modern engineering for today's roads.</p>
+      <div class="story-divider"></div>
+      <p>The frame, developed in conjunction with the legendary <strong>Harris Performance</strong>, is a masterpiece of balance. Narrow. Precise. Alive beneath you. This is not a motorcycle. It is a philosophy on wheels.</p>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section class="specs-section" id="specs">
+    <div class="specs-header reveal">
+      <div class="section-tag" style="justify-content:center;">Technical Soul</div>
+      <h2 class="specs-title">THE NUMBERS</h2>
+      <p class="specs-sub">Every figure a testament to engineering passion</p>
+    </div>
+    <div class="specs-grid">
+      <div class="spec-card reveal reveal-delay-1">
+        <span class="spec-icon">⚡</span>
+        <div><span class="spec-value">47</span><span class="spec-unit">BHP</span></div>
+        <div class="spec-name">Peak Power</div>
+        <div class="spec-detail">Delivered at 7,150 RPM — smooth, linear power with character throughout the rev range</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-2">
+        <span class="spec-icon">🔩</span>
+        <div><span class="spec-value">52</span><span class="spec-unit">NM</span></div>
+        <div class="spec-name">Peak Torque</div>
+        <div class="spec-detail">Massive mid-range torque at 5,250 RPM for real-world punch in any situation</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-3">
+        <span class="spec-icon">🏎</span>
+        <div><span class="spec-value">648</span><span class="spec-unit">CC</span></div>
+        <div class="spec-name">Displacement</div>
+        <div class="spec-detail">Air/oil-cooled 648cc parallel-twin — 78mm bore × 67.8mm stroke</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-1">
+        <span class="spec-icon">⚖️</span>
+        <div><span class="spec-value">198</span><span class="spec-unit">KG</span></div>
+        <div class="spec-name">Kerb Weight</div>
+        <div class="spec-detail">Lightweight for a twin — nimble in the city, precise on mountain passes</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-2">
+        <span class="spec-icon">⛽</span>
+        <div><span class="spec-value">12.5</span><span class="spec-unit">L</span></div>
+        <div class="spec-name">Fuel Tank</div>
+        <div class="spec-detail">Sculpted café racer tank with ARAI-claimed 27 kmpl efficiency</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-3">
+        <span class="spec-icon">🔧</span>
+        <div><span class="spec-value">6</span><span class="spec-unit">SPD</span></div>
+        <div class="spec-name">Gearbox</div>
+        <div class="spec-detail">Slipper clutch as standard — confident downshifts, smooth cornering</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE -->
+  <section class="engine-section" id="engine">
+    <div class="engine-visual reveal">
+      <div class="engine-circle">
+        <div class="engine-circle-inner">
+          <div class="engine-core">
+            <div class="engine-core-num">648</div>
+            <div class="engine-core-label">cubic cm</div>
+          </div>
+        </div>
+      </div>
+      <div class="engine-tags">
+        <div class="engine-tag">Parallel Twin</div>
+        <div class="engine-tag">Air · Oil Cooled</div>
+        <div class="engine-tag">4 Valves / Cyl</div>
+        <div class="engine-tag">Fuel Injected</div>
+        <div class="engine-tag">DOHC</div>
+      </div>
+    </div>
+    <div class="engine-info">
+      <div class="section-tag reveal">The Heartbeat</div>
+      <h2 class="engine-heading reveal reveal-delay-1">
+        THE ENGINE<br>THAT<br>DEFINES<br>A LEGEND
+      </h2>
+      <div class="engine-stat-row reveal reveal-delay-2">
+        <div class="engine-stat">
+          <div class="engine-stat-v">78mm</div>
+          <div class="engine-stat-l">Bore</div>
+        </div>
+        <div class="engine-stat">
+          <div class="engine-stat-v">67.8mm</div>
+          <div class="engine-stat-l">Stroke</div>
+        </div>
+        <div class="engine-stat">
+          <div class="engine-stat-v">10.5:1</div>
+          <div class="engine-stat-l">Compression</div>
+        </div>
+      </div>
+      <p class="story-text reveal reveal-delay-3">
+        Polished aluminium side cases, massive cylinder heads sliced with large cooling fins — the 648cc parallel twin commands attention before it even fires. A soulful thump at low revs, a crescendo as the needle climbs. This engine does not just move you forward. It moves you.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section">
+    <div class="gallery-header reveal">
+      <div>
+        <div class="section-tag">Colorways</div>
+        <h2 class="gallery-title">FIND YOUR SHADE</h2>
+      </div>
+      <div>
+        <p style="font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:3px;color:var(--silver);margin-bottom:16px;text-transform:uppercase;">2024 Color Variants</p>
+        <div class="color-options">
+          <div class="color-option c-apex active" data-name="Apex Grey"></div>
+          <div class="color-option c-slip"        data-name="Slipstream Blue"></div>
+          <div class="color-option c-barca"       data-name="Barcelona Blue"></div>
+          <div class="color-option c-ray"         data-name="Black Ray"></div>
+          <div class="color-option c-green"       data-name="Cali Green"></div>
+          <div class="color-option c-pearl"       data-name="Black Pearl"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-strip">
+      <!-- Apex Grey -->
+      <div class="gallery-card reveal">
+        <div class="gallery-card-bg" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #111 100%);">
+          <svg viewBox="0 0 300 200" width="260" opacity="0.6">
+            <ellipse cx="150" cy="160" rx="110" ry="12" fill="rgba(60,60,60,0.4)"/>
+            <circle cx="220" cy="140" r="38" fill="none" stroke="#555" stroke-width="8"/>
+            <g stroke="#888" stroke-width="1">
+              <line x1="220" y1="102" x2="220" y2="178"/>
+              <line x1="182" y1="140" x2="258" y2="140"/>
+              <line x1="195" y1="113" x2="245" y2="167"/>
+              <line x1="245" y1="113" x2="195" y2="167"/>
+            </g>
+            <circle cx="220" cy="140" r="8" fill="#666"/>
+            <circle cx="80" cy="140" r="38" fill="none" stroke="#555" stroke-width="8"/>
+            <g stroke="#888" stroke-width="1">
+              <line x1="80" y1="102" x2="80" y2="178"/>
+              <line x1="42" y1="140" x2="118" y2="140"/>
+            </g>
+            <circle cx="80" cy="140" r="8" fill="#666"/>
+            <path d="M 95 85 Q 120 65 175 62 Q 195 62 200 75 Q 195 90 170 94 Q 135 98 100 96 Z" fill="#2a2a2a"/>
+            <rect x="137" y="70" width="45" height="16" rx="2" fill="#c8371a"/>
+            <path d="M 93 96 L 100 140" stroke="#333" stroke-width="6"/>
+            <path d="M 195 78 L 220 140" stroke="#333" stroke-width="5"/>
+            <path d="M 130 120 Q 110 135 90 140 Q 215 140 225 140 Q 235 140 238 135" fill="none" stroke="#777" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="70" cy="85" r="16" fill="#111" stroke="#666" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">
+          Apex Grey
+          <div class="gallery-card-sub">Blacked-Out Edition</div>
+        </div>
+      </div>
+
+      <!-- Slipstream Blue -->
+      <div class="gallery-card reveal reveal-delay-1">
+        <div class="gallery-card-bg" style="background: linear-gradient(135deg, #0a1525 0%, #1a2d50 50%, #0d1a30 100%);">
+          <svg viewBox="0 0 300 200" width="260" opacity="0.65">
+            <circle cx="220" cy="140" r="38" fill="none" stroke="#1e3a6e" stroke-width="8"/>
+            <g stroke="#2a5099" stroke-width="1">
+              <line x1="220" y1="102" x2="220" y2="178"/>
+              <line x1="182" y1="140" x2="258" y2="140"/>
+            </g>
+            <circle cx="220" cy="140" r="8" fill="#2a5099"/>
+            <circle cx="80" cy="140" r="38" fill="none" stroke="#1e3a6e" stroke-width="8"/>
+            <g stroke="#2a5099" stroke-width="1">
+              <line x1="80" y1="102" x2="80" y2="178"/>
+              <line x1="42" y1="140" x2="118" y2="140"/>
+            </g>
+            <circle cx="80" cy="140" r="8" fill="#2a5099"/>
+            <path d="M 95 85 Q 120 65 175 62 Q 195 62 200 75 Q 195 90 170 94 Q 135 98 100 96 Z" fill="#1a2d50"/>
+            <rect x="137" y="70" width="45" height="16" rx="2" fill="#c8371a"/>
+            <path d="M 130 120 Q 110 135 90 140 Q 215 140 225 140 Q 235 140 238 135" fill="none" stroke="#2a5099" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="70" cy="85" r="16" fill="#0d1a30" stroke="#2a5099" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="gallery-card-overlay" style="background:linear-gradient(to top,rgba(10,21,37,0.95),transparent 50%)"></div>
+        <div class="gallery-card-label">
+          Slipstream Blue
+          <div class="gallery-card-sub">Blacked-Out Edition</div>
+        </div>
+      </div>
+
+      <!-- Cali Green -->
+      <div class="gallery-card reveal reveal-delay-2">
+        <div class="gallery-card-bg" style="background: linear-gradient(135deg, #1a2a10 0%, #2d4a20 50%, #111a0d 100%);">
+          <svg viewBox="0 0 300 200" width="260" opacity="0.65">
+            <circle cx="220" cy="140" r="38" fill="none" stroke="#2a4a18" stroke-width="8"/>
+            <g stroke="#3a6a28" stroke-width="1">
+              <line x1="220" y1="102" x2="220" y2="178"/>
+              <line x1="182" y1="140" x2="258" y2="140"/>
+            </g>
+            <circle cx="220" cy="140" r="8" fill="#3a6a28"/>
+            <circle cx="80" cy="140" r="38" fill="none" stroke="#2a4a18" stroke-width="8"/>
+            <g stroke="#3a6a28" stroke-width="1">
+              <line x1="80" y1="102" x2="80" y2="178"/>
+              <line x1="42" y1="140" x2="118" y2="140"/>
+            </g>
+            <circle cx="80" cy="140" r="8" fill="#3a6a28"/>
+            <path d="M 95 85 Q 120 65 175 62 Q 195 62 200 75 Q 195 90 170 94 Q 135 98 100 96 Z" fill="#2d4a20"/>
+            <rect x="137" y="70" width="45" height="16" rx="2" fill="#c8371a"/>
+            <path d="M 130 120 Q 110 135 90 140 Q 215 140 225 140 Q 235 140 238 135" fill="none" stroke="#3a6a28" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="70" cy="85" r="16" fill="#111a0d" stroke="#3a6a28" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="gallery-card-overlay" style="background:linear-gradient(to top,rgba(17,26,13,0.95),transparent 50%)"></div>
+        <div class="gallery-card-label">
+          Cali Green
+          <div class="gallery-card-sub">Chrome Edition</div>
+        </div>
+      </div>
+
+      <!-- Black Pearl -->
+      <div class="gallery-card reveal reveal-delay-3">
+        <div class="gallery-card-bg" style="background: radial-gradient(ellipse at 40% 40%, #1a1510 0%, #0a0804 100%);">
+          <svg viewBox="0 0 300 200" width="260" opacity="0.7">
+            <circle cx="220" cy="140" r="38" fill="none" stroke="#3a3020" stroke-width="8"/>
+            <g stroke="#c9a84c" stroke-width="1" opacity="0.6">
+              <line x1="220" y1="102" x2="220" y2="178"/>
+              <line x1="182" y1="140" x2="258" y2="140"/>
+              <line x1="195" y1="113" x2="245" y2="167"/>
+              <line x1="245" y1="113" x2="195" y2="167"/>
+            </g>
+            <circle cx="220" cy="140" r="8" fill="#c9a84c"/>
+            <circle cx="80" cy="140" r="38" fill="none" stroke="#3a3020" stroke-width="8"/>
+            <g stroke="#c9a84c" stroke-width="1" opacity="0.6">
+              <line x1="80" y1="102" x2="80" y2="178"/>
+              <line x1="42" y1="140" x2="118" y2="140"/>
+              <line x1="55" y1="113" x2="105" y2="167"/>
+              <line x1="105" y1="113" x2="55" y2="167"/>
+            </g>
+            <circle cx="80" cy="140" r="8" fill="#c9a84c"/>
+            <path d="M 95 85 Q 120 65 175 62 Q 195 62 200 75 Q 195 90 170 94 Q 135 98 100 96 Z" fill="#1a1510"/>
+            <rect x="137" y="70" width="45" height="16" rx="2" fill="#c8371a"/>
+            <path d="M 130 120 Q 110 135 90 140 Q 215 140 225 140 Q 235 140 238 135" fill="none" stroke="#c9a84c" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+            <circle cx="70" cy="85" r="16" fill="#0a0804" stroke="#c9a84c" stroke-width="2" opacity="0.7"/>
+          </svg>
+        </div>
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">
+          Black Pearl
+          <div class="gallery-card-sub">Chrome Edition</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features-section">
+    <div class="reveal">
+      <div class="section-tag">What Makes It Special</div>
+      <h2 class="specs-title">CRAFTED FOR<br>THE PURIST</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item reveal reveal-delay-1">
+        <div class="feature-num">01</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="8"/>
+          <line x1="20" y1="4" x2="20" y2="8"/><line x1="20" y1="32" x2="20" y2="36"/>
+          <line x1="4" y1="20" x2="8" y2="20"/><line x1="32" y1="20" x2="36" y2="20"/>
+        </svg>
+        <div class="feature-name">LED Headlight</div>
+        <div class="feature-desc">Full LED illumination front and rear. The round headlamp — a café racer icon — now blazes with modern efficiency while retaining its classic soul.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-2">
+        <div class="feature-num">02</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <path d="M 8 32 Q 8 8 20 8 Q 32 8 32 32"/>
+          <path d="M 12 32 Q 12 14 20 14 Q 28 14 28 32"/>
+          <line x1="8" y1="32" x2="32" y2="32"/>
+        </svg>
+        <div class="feature-name">Harris Frame</div>
+        <div class="feature-desc">A tubular steel double-cradle frame designed by Harris Performance — the legendary British chassis specialists. 20.4kg of precise engineering.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-3">
+        <div class="feature-num">03</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <path d="M 20 6 L 34 14 L 34 26 L 20 34 L 6 26 L 6 14 Z"/>
+          <circle cx="20" cy="20" r="6"/>
+        </svg>
+        <div class="feature-name">Dual-Channel ABS</div>
+        <div class="feature-desc">Confidence-inspiring braking in all conditions. Bybre callipers front and rear, with ABS calibrated for the sporty riding style the GT 650 demands.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-4">
+        <div class="feature-num">04</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <circle cx="20" cy="20" r="14"/>
+          <path d="M 14 20 Q 20 10 26 20 Q 20 30 14 20"/>
+          <circle cx="20" cy="20" r="3"/>
+        </svg>
+        <div class="feature-name">Slipper Clutch</div>
+        <div class="feature-desc">Standard fitment. Prevents rear wheel hop under aggressive downshifting. Corner with confidence. Brake late. Carry speed.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-1">
+        <div class="feature-num">05</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <rect x="8" y="12" width="24" height="16" rx="2"/>
+          <circle cx="20" cy="20" r="4"/>
+          <line x1="8" y1="20" x2="4" y2="20"/>
+          <line x1="32" y1="20" x2="36" y2="20"/>
+        </svg>
+        <div class="feature-name">Adjustable Controls</div>
+        <div class="feature-desc">New aluminium switch cubes. Adjustable brake and clutch levers. Premium handlebar grips. Every touchpoint dialled for the rider.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-2">
+        <div class="feature-num">06</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <path d="M 10 30 Q 10 15 20 12 Q 30 15 30 30"/>
+          <path d="M 15 30 Q 15 20 20 18 Q 25 20 25 30"/>
+          <line x1="10" y1="30" x2="30" y2="30"/>
+        </svg>
+        <div class="feature-name">Café Racer Ergonomics</div>
+        <div class="feature-desc">Clip-on handlebars. Rear-set footpegs. Sculpted seat with foam-mesh material. The riding position that defines a generation.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-3">
+        <div class="feature-num">07</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <circle cx="20" cy="20" r="12"/>
+          <path d="M 20 8 L 20 20 L 28 28"/>
+          <circle cx="20" cy="20" r="2"/>
+        </svg>
+        <div class="feature-name">Analogue Heritage</div>
+        <div class="feature-desc">Twin-pod instrument cluster. An analogue tachometer and speedometer. No touchscreens. No distractions. Just you and the road.</div>
+      </div>
+      <div class="feature-item reveal reveal-delay-4">
+        <div class="feature-num">08</div>
+        <svg class="feature-icon-svg" viewBox="0 0 40 40" fill="none" stroke="var(--gold)" stroke-width="1.5">
+          <path d="M 8 28 Q 8 16 20 12 Q 32 16 32 28"/>
+          <path d="M 14 28 L 26 28"/>
+          <circle cx="20" cy="22" r="4"/>
+          <line x1="20" y1="12" x2="20" y2="18"/>
+        </svg>
+        <div class="feature-name">CEAT Sport Tyres</div>
+        <div class="feature-desc">Upgraded CEAT Zoom Cruz tyres on alloy wheels. 100/80-17 front, 130/70-17 rear. Confidence through every corner.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section class="heritage" id="heritage">
+    <div class="heritage-visual">
+      <div class="heritage-year">1965</div>
+      <div class="heritage-timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-year">1955</div>
+          <div class="timeline-content">
+            <div class="timeline-title">The Café Racer Culture Begins</div>
+            <div class="timeline-text">British youth start modifying their bikes to race between cafés. The "ton-up boys" — riding at 100mph — become a subculture that defines a generation.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-year">1965</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Continental GT 250 Born</div>
+            <div class="timeline-text">Royal Enfield launches the original Continental GT 250 — the most powerful 250cc production bike of its day. A purist's machine for a purist's era.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-year">2018</div>
+          <div class="timeline-content">
+            <div class="timeline-title">The Twin Returns</div>
+            <div class="timeline-text">The Continental GT 650 is reborn with a brand-new 648cc parallel-twin, Harris Performance chassis, and the DNA of the 1965 legend intact.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Refined for a New Era</div>
+            <div class="timeline-text">LED lighting, premium controls, new colorways, improved CEAT tyres, and a reimagined seat. The legend evolves without losing its soul.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="heritage-quote reveal reveal-delay-2">
+      <div class="quote-mark">"</div>
+      <p class="quote-text">The new Twins have the same old-school cool factor that fans have come to expect — with some more premium touches.</p>
+      <div class="quote-attr">— Mark Wells, Chief of Design, Royal Enfield</div>
+      <div style="margin-top:48px;">
+        <div class="section-tag">The Family</div>
+        <p class="story-text" style="margin-top:12px;">The GT 650 shares its legendary 648cc parallel twin with the Interceptor 650, Shotgun 650, and Super Meteor 650 — a proven, beloved engine that powers an entire dynasty of motorcycles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing-section" id="pricing">
+    <div class="pricing-bg-text">GT650</div>
+    <div class="section-tag reveal" style="justify-content:center;">Own the Legend</div>
+    <h2 class="pricing-title reveal">THE CONTINENTAL GT 650</h2>
+    <div class="pricing-price reveal">$6,349</div>
+    <p class="pricing-note reveal">Starting MSRP · Available at Royal Enfield dealers worldwide</p>
+    <div class="pricing-cta reveal">
+      <a href="#" class="btn-primary">Book a Test Ride</a>
+      <a href="#" class="btn-ghost">Find a Dealer</a>
+    </div>
+    <div class="pricing-badges reveal">
+      <div class="pricing-badge">
+        <div class="pricing-badge-val">2 YEAR</div>
+        <div class="pricing-badge-label">Manufacturer Warranty</div>
+      </div>
+      <div class="pricing-badge">
+        <div class="pricing-badge-val">6 COLORS</div>
+        <div class="pricing-badge-label">2024 Variants Available</div>
+      </div>
+      <div class="pricing-badge">
+        <div class="pricing-badge-val">HARRIS</div>
+        <div class="pricing-badge-label">Performance Chassis</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-brand">Royal Enfield</div>
+      <p class="footer-tagline">Pure Motorcycling since 1901.<br>The Continental GT 650 — a café racer for the ages.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Models</div>
+      <ul class="footer-links">
+        <li><a href="#">Continental GT 650</a></li>
+        <li><a href="#">Interceptor 650</a></li>
+        <li><a href="#">Super Meteor 650</a></li>
+        <li><a href="#">Shotgun 650</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Explore</div>
+      <ul class="footer-links">
+        <li><a href="#">Specifications</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Apparel</a></li>
+        <li><a href="#">Community</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Connect</div>
+      <ul class="footer-links">
+        <li><a href="#">Find a Dealer</a></li>
+        <li><a href="#">Book Test Ride</a></li>
+        <li><a href="#">Service Centers</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Royal Enfield Motors Ltd. All rights reserved.</span>
+      <span>Website built with passion for motorcycling</span>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
